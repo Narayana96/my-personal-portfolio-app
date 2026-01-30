@@ -1,0 +1,7 @@
+.metadata-container .metedata-grid .metadata-row .metadata-label{
+    color: var(--header-label);
+}
+
+.metadata-container .metedata-grid .metadata-row .metadata-value{
+    color: var(--header-value);
+}

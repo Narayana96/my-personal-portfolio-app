@@ -1,0 +1,7 @@
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--background-primary);
+  color: var(--text-primary);
+  font-family: system-ui, sans-serif;
+}
